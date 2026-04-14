@@ -36,7 +36,7 @@ func main() {
 	checker.Run(ctx)
 
 	fmt.Println("\n\nShutting down...")
-	fmt.Println(checker.FinalReport())
+	// fmt.Println(checker.FinalReport())
 
 	time.Sleep(100 * time.Millisecond)
 	leaked := runtime.NumGoroutine() - goroutinesBefore
